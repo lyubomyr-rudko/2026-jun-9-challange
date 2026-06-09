@@ -38,6 +38,22 @@ npm run lint
 npm run preview
 ```
 
+## Deploy to GitHub Pages
+
+This repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`.
+It builds the Vite app and publishes the generated `dist` directory to GitHub Pages.
+
+To enable deployment:
+
+1. Push this repository to GitHub.
+2. In GitHub, open the repository settings.
+3. Go to **Pages**.
+4. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+5. Push to `master` or `main`, or manually run **Deploy to GitHub Pages** from the **Actions** tab.
+
+After the workflow finishes, the published URL is shown in the workflow summary and in the
+repository's **Settings > Pages** page.
+
 ## Shareable Theme URL
 
 The theme is stored in URL query parameters. On initial page load, the app parses and validates those parameters. Invalid values fall back to defaults. On every theme change, the URL is updated with `history.replaceState`, so users can copy the current URL and reopen the exact same theme.
